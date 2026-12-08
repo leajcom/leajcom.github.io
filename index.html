@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luis Eduardo Araya Jorquera</title>
+<meta name="description" content="Sitio oficial de Luis Eduardo Araya Jorquera, escritor chileno. Sus libros en español e inglés, disponibles en Amazon.">
+<meta property="og:title" content="Luis Eduardo Araya Jorquera, escritor">
+<meta property="og:description" content="Libros en español e inglés, disponibles en Amazon.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE  sobria, literaria, duradera: un autor, no una marca
+   IDEA   la página de catálogo de una editorial independiente: libros grandes sobre papel blanco
+   PICTURE las tres portadas reales, de pie y con su sombra, como en una mesa de librería
+   COLOUR blanco y tinta casi negra; los colores los ponen las portadas; banda de piedra fría
+   TYPE   Newsreader (titulares) + Instrument Sans (texto)
+   LAYOUT nombre arriba a lo ancho, portadas debajo a lo ancho; en teléfono, nombre, portadas, botones */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121314);--ink:light-dark(#141517,#ecebe8);--mute:light-dark(#5b5e63,#a4a7ab);--alt:light-dark(#f1f1ef,#1b1c1e);--line:light-dark(#dcdcd8,#2c2d30);--btn:light-dark(#141517,#ecebe8);--btnt:light-dark(#ffffff,#141517)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:400;line-height:1.05;letter-spacing:-.02em;text-wrap:balance;margin:0}
+img{max-width:100%;display:block}
+a{color:inherit}
+.band{padding-block:clamp(36px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;background:var(--btn);color:var(--btnt);text-decoration:none;font-weight:500;font-size:15px;border:1px solid var(--btn)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn:hover{opacity:.85}.btn:focus-visible,a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav{max-width:1180px;margin:0 auto;padding:14px max(5vw,16px);display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center;justify-content:space-between}
+.brand{font-family:Newsreader,Georgia,serif;font-size:19px;text-decoration:none}
+nav ul{display:flex;flex-wrap:wrap;gap:4px 22px;list-style:none;margin:0;padding:0}
+nav ul a{text-decoration:none;font-size:15px;color:var(--mute);padding:8px 0;display:inline-block}
+nav ul a:hover{color:var(--ink)}
+</style>
+<header>
+  <nav aria-label="Principal">
+    <a class="brand" href="#inicio">Luis Eduardo Araya Jorquera</a>
+    <ul>
+      <li><a href="#libros">Libros</a></li>
+      <li><a href="#sobre-mi">Sobre mí</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+</header>
+
+<style>
+.hero{padding-bottom:0}
+.hero h1{font-size:clamp(46px,8.4vw,104px);max-width:11ch}
+.hero .lead{font-size:clamp(18px,2vw,21px);color:var(--mute);max-width:36ch;margin:22px 0 28px}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px 48px;align-items:end}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.shelf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,3.5vw,56px);align-items:end;margin-top:clamp(40px,6vw,72px);padding:clamp(28px,4vw,56px) clamp(8px,4vw,64px) 0;background:var(--alt);border-radius:4px 4px 0 0}
+.shelf a{display:block;transform:translateY(0);transition:transform .35s ease}
+.shelf a:hover{transform:translateY(-8px)}
+.shelf img{width:100%;aspect-ratio:500/784;object-fit:cover;border-radius:2px 4px 4px 2px;box-shadow:0 1px 0 rgba(0,0,0,.25),12px 18px 28px -14px rgba(0,0,0,.45)}
+.shelf .base{grid-column:1/-1;height:14px;margin:0 calc(-1*clamp(8px,4vw,64px));background:var(--line)}
+@media(max-width:760px){.hero .top{grid-template-columns:1fr}.hero .lead{margin-bottom:20px}}
+</style>
+<section id="inicio" class="band hero">
+  <div class="wrap">
+    <div class="top">
+      <h1>Luis Eduardo Araya Jorquera</h1>
+      <div>
+        <p class="lead">Escritor chileno. Libros sobre la conciencia, el origen y el tiempo que estamos viviendo, en español e inglés.</p>
+        <div class="acts">
+          <a class="btn" href="#libros">Ver los libros</a>
+          <a class="btn ghost" href="#contacto">Contacto</a>
+        </div>
+      </div>
+    </div>
+    <div class="shelf" aria-label="Portadas">
+      <a href="#el-despertar"><img src="cover1.jpg" alt="Portada de El Despertar"></a>
+      <a href="#mas-que-humanos"><img src="cover2.jpg" alt="Portada de Más que Humanos"></a>
+      <a href="#camino"><img src="cover3.jpg" alt="Portada de Camino hacia la revelación"></a>
+      <div class="base"></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.books{border-top:1px solid var(--line)}
+.books .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 48px;align-items:end;margin-bottom:clamp(28px,4vw,48px)}
+.books h2{font-size:clamp(34px,4.4vw,52px)}
+.books .head p{color:var(--mute);margin:0;max-width:46ch}
+.book{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:clamp(20px,4vw,56px);padding:clamp(28px,4vw,44px) 0;border-top:1px solid var(--line);align-items:start}
+.book img{width:100%;aspect-ratio:500/784;object-fit:cover;border-radius:2px 4px 4px 2px;box-shadow:10px 14px 24px -14px rgba(0,0,0,.45)}
+.book .n{font-size:14px;color:var(--mute);margin:0 0 10px}
+.book h3{font-size:clamp(30px,3.6vw,44px)}
+.book .sub{font-family:Newsreader,Georgia,serif;font-style:italic;font-size:clamp(19px,2vw,22px);color:var(--mute);margin:8px 0 18px}
+.book .txt{max-width:62ch;margin:0 0 22px}
+.book .en{font-size:15px;color:var(--mute);margin:0 0 18px}
+.book .en i{font-family:Newsreader,Georgia,serif;font-size:17px;color:var(--ink)}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.all{margin-top:8px;padding-top:28px;border-top:1px solid var(--line)}
+@media(max-width:620px){.books .head{grid-template-columns:1fr}.book{grid-template-columns:minmax(0,120px) minmax(0,1fr);gap:18px}.book .txt,.book .en,.links{grid-column:1/-1}.book .body{display:contents}.book .ttl{grid-column:2}}
+</style>
+<section id="libros" class="band books">
+  <div class="wrap">
+    <div class="head">
+      <h2>Los libros</h2>
+      <p>Tres libros que forman un solo recorrido: el despertar de una persona, el origen olvidado de la especie y lo que la humanidad está viviendo ahora. Cada uno se puede leer por separado.</p>
+    </div>
+
+    <article class="book" id="el-despertar">
+      <img src="cover1.jpg" alt="El Despertar" loading="lazy">
+      <div class="body">
+        <div class="ttl">
+          <p class="n">Libro 1</p>
+          <h3>El Despertar</h3>
+          <p class="sub">Un viaje hacia la conciencia que siempre estuvo en ti</p>
+        </div>
+        <p class="txt">Nace de una pérdida que se transformó en portal, de las montañas y los silencios del norte de Chile. No propone un único camino ni impone una verdad: acompaña. No está escrito por un maestro que ha llegado, sino por un testigo que comparte lo que ha comprendido en su propio camino.</p>
+        <p class="en">En inglés: <i>The Awakening</i></p>
+        <div class="links">
+          <a class="btn" href="https://www.amazon.com/dp/B0H6P251BS" target="_blank" rel="noopener">Comprar en Amazon</a>
+          <a class="btn ghost" href="https://www.amazon.com/dp/B0HPMVXHH6" target="_blank" rel="noopener">English edition</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="book" id="mas-que-humanos">
+      <img src="cover2.jpg" alt="Más que Humanos" loading="lazy">
+      <div class="body">
+        <div class="ttl">
+          <p class="n">Libro 2</p>
+          <h3>Más que Humanos</h3>
+          <p class="sub">El Origen Olvidado</p>
+        </div>
+        <p class="txt">Una invitación a recuperar la memoria de nuestro verdadero origen y a comprender los desequilibrios que hemos vivido como especie. No trae respuestas cerradas: devuelve el derecho a hacerse las preguntas más grandes. «No vengo a afirmar lo que no se puede probar. Vengo a señalar lo que ya no se puede negar.»</p>
+        <p class="en">En inglés: <i>More Than Human</i></p>
+        <div class="links">
+          <a class="btn" href="https://www.amazon.com/dp/B0HG6WFYP8" target="_blank" rel="noopener">Comprar en Amazon</a>
+          <a class="btn ghost" href="https://www.amazon.com/dp/B0HPXK3323" target="_blank" rel="noopener">English edition</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="book" id="camino">
+      <img src="cover3.jpg" alt="Camino hacia la revelación" loading="lazy">
+      <div class="body">
+        <div class="ttl">
+          <p class="n">Libro 3</p>
+          <h3>Camino hacia la revelación</h3>
+          <p class="sub">El despertar de la humanidad en tiempo real</p>
+        </div>
+        <p class="txt">Durante décadas, quien decía haber visto algo en el cielo aprendía rápido a callarse. Este libro sigue lo que los propios archivos oficiales han ido reconociendo, distingue con cuidado lo documentado de lo que no lo está, y pregunta qué nos pasa a nosotros cuando una institución empieza a revelar.</p>
+        <p class="en">En inglés: <i>The Path to Revelation</i></p>
+        <div class="links">
+          <a class="btn" href="https://www.amazon.com/dp/B0HSLT76G1" target="_blank" rel="noopener">Comprar en Amazon</a>
+          <a class="btn ghost" href="https://www.amazon.com/dp/B0HSLVYSGZ" target="_blank" rel="noopener">English edition</a>
+        </div>
+      </div>
+    </article>
+
+    <p class="all">Disponibles en Kindle, tapa blanda y tapa dura. <a href="https://www.amazon.com/stores/author/B0HGQP73XQ" target="_blank" rel="noopener">Ver todos los títulos en la página de autor de Amazon</a>.</p>
+  </div>
+</section>
+
+<style>
+.about{background:var(--alt)}
+.about .wrap{display:grid;grid-template-columns:minmax(0,0.85fr) minmax(0,1.4fr);gap:clamp(28px,5vw,72px);align-items:center}
+.about img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:4px}
+.about h2{font-size:clamp(34px,4.4vw,52px);margin-bottom:20px}
+.about p{margin:0 0 16px;max-width:60ch}
+@media(max-width:700px){.about .wrap{grid-template-columns:1fr}.about img{max-width:340px}}
+</style>
+<section id="sobre-mi" class="band about">
+  <div class="wrap">
+    <img src="author.jpg" alt="Luis Eduardo Araya Jorquera" loading="lazy">
+    <div>
+      <h2>Sobre mí</h2>
+      <p>Nací en Illapel, en la Región de Coquimbo, Chile. Soy relacionador público y licenciado en Ciencias de la Comunicación, y durante años me he dedicado al oficio de comunicar y conectar con las personas.</p>
+      <p>La escritura es el lugar donde ordeno lo que observo y lo que quiero comprender. Escribo desde la experiencia personal y desde las preguntas que acompañan a cualquier ser humano: quiénes somos, de dónde venimos y qué significa vivir despierto en un tiempo de cambios profundos.</p>
+      <p>Vivo entre Illapel y Santiago. La bicicleta de montaña, la música, la fotografía y la naturaleza me acompañan siempre.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact h2{font-size:clamp(34px,4.4vw,52px);margin-bottom:12px}
+.contact .intro{color:var(--mute);margin:0 0 32px;max-width:50ch}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:0;border-top:1px solid var(--line)}
+.cgrid a{display:block;padding:22px 20px 22px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.cgrid span{display:block;font-size:14px;color:var(--mute);margin-bottom:4px}
+.cgrid b{font-weight:500;font-size:18px;overflow-wrap:anywhere}
+.cgrid a:hover b{text-decoration:underline}
+</style>
+<section id="contacto" class="band contact">
+  <div class="wrap">
+    <h2>Contacto</h2>
+    <p class="intro">Para lectores, prensa, librerías y editoriales.</p>
+    <div class="cgrid">
+      <a href="mailto:l.e.a.j@outlook.com"><span>Correo</span><b>l.e.a.j@outlook.com</b></a>
+      <a href="https://wa.me/56993343534" target="_blank" rel="noopener"><span>WhatsApp</span><b>+56 9 9334 3534</b></a>
+      <a href="https://x.com/leajcom" target="_blank" rel="noopener"><span>X</span><b>@leajcom</b></a>
+      <a href="https://www.linkedin.com/in/luis-eduardo-araya-jorquera-6b2b60b0" target="_blank" rel="noopener"><span>LinkedIn</span><b>Perfil profesional</b></a>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{border-top:1px solid var(--line);padding:28px max(5vw,16px);color:var(--mute);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+</style>
+<footer>
+  <div class="wrap">
+    <span>© 2026 Luis Eduardo Araya Jorquera. Todos los derechos reservados. Obras inscritas en el Registro de Propiedad Intelectual de Chile.</span>
+    <span>Illapel · Santiago, Chile</span>
+  </div>
+</footer>
+
+</body>
+</html>
